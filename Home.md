@@ -5,3 +5,11 @@ Especialização nos diários oficiais da união, do estado de SP e da capital d
 * Tabelas grandes podem ocupar a página inteira (1 coluna).
 * A posição X das linhas de texto de qualquer coluna é sempre a mesma.
 * Os blocos de ocupação da coluna não são curtos, possuem altura de pelo menos 3 linhas.
+
+-----
+
+Lembretes:
+
+* Fonte e comunidade geral: https://poppler.freedesktop.org/
+* Relação com mantenedor do Poppler no Brasil, nosso fork. usando [procedimento padrão](https://help.github.com/articles/syncing-a-fork/) depois de ter feito `git remote add upstream https://github.com/mingodad/poppler.git` sobre o clone do fork.
+ 
