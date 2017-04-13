@@ -13,3 +13,5 @@ Lembretes:
 * Fonte e comunidade geral: https://poppler.freedesktop.org/
 * Relação com mantenedor do Poppler no Brasil, nosso fork. usando [procedimento padrão](https://help.github.com/articles/syncing-a-fork/) depois de ter feito `git remote add upstream https://github.com/mingodad/poppler.git` sobre o clone do fork.
  
+
+https://github.com/edmundoandrade/pdfreader4humans
