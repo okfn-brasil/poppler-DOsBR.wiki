@@ -13,5 +13,6 @@ Lembretes:
 * Fonte e comunidade geral: https://poppler.freedesktop.org/
 * Relação com mantenedor do Poppler no Brasil, nosso fork. usando [procedimento padrão](https://help.github.com/articles/syncing-a-fork/) depois de ter feito `git remote add upstream https://github.com/mingodad/poppler.git` sobre o clone do fork.
  
-
-https://github.com/edmundoandrade/pdfreader4humans
+* outras funcoes como img https://pdfbox.apache.org/2.0/commandline.html#extracttext
+* convert bem para HTML5 https://www.idrsolutions.com/online-pdf-to-html5-converter/
+* conferir https://github.com/edmundoandrade/pdfreader4humans
