@@ -16,3 +16,4 @@ Lembretes:
 * outras funcoes como img https://pdfbox.apache.org/2.0/commandline.html#extracttext
 * convert bem para HTML5 https://www.idrsolutions.com/online-pdf-to-html5-converter/
 * conferir https://github.com/edmundoandrade/pdfreader4humans
+* conferir https://github.com/pdfminer/pdfminer.six (ver [issue #60](https://github.com/pdfminer/pdfminer.six/issues/60))
